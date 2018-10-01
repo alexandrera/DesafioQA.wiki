@@ -1,6 +1,6 @@
- -- Setup instructions for windows -- 
+** -- Setup instructions for windows -- **
 
-1. Install Chocolatey
+**1. Install Chocolatey**
 
 https://chocolatey.org/install
 
@@ -9,7 +9,7 @@ Command to install chocolatey (command prompt):
 @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 
 
-2. Cucumber
+**2. Cucumber**
 
 Before we begin, you will need the following:
 
@@ -29,17 +29,17 @@ C:\> choco install maven
 
 C:\> choco install eclipse
 
-3. Add the file selenium-server-standalone-3.14.0.jar and chromedriver.exe in the (C:) drive
+**3. Add the file selenium-server-standalone-3.14.0.jar and chromedriver.exe in the (C:) drive**
 
 Selenium Server: https://goo.gl/FCSwwD
 
 Chromedriver: 	 https://chromedriver.storage.googleapis.com/index.html?path=2.42/
 
-4. Clone the project into a folder
+**4. Clone the project into a folder**
 
 -- Instruction to run --
 
-5. Open folder on command prompt and use: 
+**5. Open folder on command prompt and use: **
 
 mvn test
 
